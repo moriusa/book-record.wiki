@@ -1,1 +1,7 @@
-Welcome to the book-record wiki!
+## page
+- ホーム
+- 本棚
+- 本検索
+- 本追加
+- 新規登録
+- ログイン
